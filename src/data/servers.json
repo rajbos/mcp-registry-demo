@@ -124,6 +124,28 @@
           "isLatest": true
         }
       }
+    },
+    {
+      "server": {
+        "name": "com.altworthy/directory",
+        "description": "Compare alternatives to Big Tech apps by ownership, price and license, with dated sources.",
+        "title": "Altworthy",
+        "version": "1.0.0",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://altworthy.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "publishedAt": "2026-12-28T16:42:57.10105Z",
+          "updatedAt": "2026-12-28T16:42:57.10105Z",
+          "isLatest": true
+        }
+      }
     }
   ]
 }
